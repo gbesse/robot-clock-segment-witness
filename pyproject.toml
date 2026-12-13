@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robot-clock-segment-witness"
+version = "0.1.0a1"
+description = "FR: Séparer les ruptures d’horloge des ruptures de cadence | EN: Separate clock resets from frame cadence gaps | ES: Separar reinicios del reloj de saltos de cadencia"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+robot-clock-segment-witness = "robot_clock_segment_witness.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["robot_clock_segment_witness*"]
